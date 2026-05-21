@@ -1,0 +1,5 @@
+*.log
+*.txt
+crash-report.*
+.DS_Store
+Thumbs.db
